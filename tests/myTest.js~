@@ -1,0 +1,22 @@
+// @ts-check
+import { test, expect } from '@playwright/test';
+
+test( 'check the title containts swag', async({ page }) => {
+  await page.goto('https://www.saucedemo.com/');
+
+  expect(page).toHaveTitle(/Swag/);
+});
+
+test( 'check the title containts labs', async({ page }) => {
+  await page.goto('https://www.saucedemo.com');
+
+  expect(page).toHaveTitle(/Labs/);
+});
+
+test( 'ensure username is required', async({ page }) => {
+  await page.goto('https://www.saucedemo.com');
+
+  await page.getByRole('button', { name:'Login' }).click();
+
+  await expect(page.getByText("Username is required")).toBeVisible();
+})
