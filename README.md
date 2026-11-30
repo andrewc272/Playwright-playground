@@ -1,0 +1,1 @@
+Playground to demonstrate end to end testing with playwright. See `/tests/myTest.spec.js` for my work testing.
