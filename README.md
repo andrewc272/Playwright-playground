@@ -1,1 +1,1 @@
-Playground to demonstrate end to end testing with playwright. See `/tests/myTest.spec.js` for my work testing.
+Playground to demonstrate end to end testing with playwright. See `/tests/myTest.spec.js` for my work testing. Also see the "Actions" tab to see successful testing.
